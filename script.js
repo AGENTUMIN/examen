@@ -85,7 +85,7 @@ radar(
 
                 L.marker([-34.599722, -58.373056])
                     .addTo(map)
-                    .bindPopup("<b>Universidad de Buenos Aires</b><br />Facultad de Arquitectura y Urbanismo.")
+                    .bindPopup("<b>Universidad de Buenos Aires</b><br />Facultad de Arquitectura, Diseño y Urbanismo.")
                     .openPopup();
             });
         
