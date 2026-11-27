@@ -25,38 +25,56 @@
                 ranking("universidades", datos.universidades);
                 ranking("escuelas", datos.escuelas);
 
-const radar = (id, origen, destino) =>
-new Chart(document.getElementById(id), {
-type: "radar",
-data: {
-labels: ["Citaciones por Facultad", "Reputación de Empleador", "Reputación Académica", "Empleabilidad", "Sustentabilidad", "Red de Investigación Internacional", "Proporción de Profesorado Internacional"],
-datasets: [
-{
-label: "Origen",
-data: origen,
-borderColor: "rgb(54, 162, 235)",
-backgroundColor: "rgba(54, 162, 235, 0.2)",
-},
-{
-label: "Destino",
-data: destino,
-borderColor: "rgb(255, 99, 132)",
-backgroundColor: "rgba(255, 99, 132, 0.2)",
-},
-],
-},
-});
+const radar = (id, labels, origen, destino) =>
+  new Chart(document.getElementById(id), {
+    type: "radar",
+    data: {
+      labels,
+      datasets: [
+        {
+          label: "Origen",
+          data: origen,
+          borderColor: "rgb(54, 162, 235)",
+          backgroundColor: "rgba(54, 162, 235, 0.2)",
+        },
+        {
+          label: "Destino",
+          data: destino,
+          borderColor: "rgb(255, 99, 132)",
+          backgroundColor: "rgba(255, 99, 132, 0.2)",
+        },
+      ],
+    },
+  });
 
 radar(
-"comparaUniversidades",
-[16, 85, 92, 95, 66, 76, 10],
-[2, 91, 98, 99, 71, 75, 71]
+  "comparaUniversidades",
+  [
+    "Citaciones por Facultad",
+    "Reputación de Empleador",
+    "Reputación Académica",
+    "Empleabilidad",
+    "Sustentabilidad",
+    "Red de Investigación Internacional",
+    "Proporción de Profesorado Internacional",
+  ],
+  [16, 85, 92, 95, 66, 76, 10],
+  [2, 91, 98, 99, 71, 75, 71]
 );
 
 radar(
-"comparaEscuelas",
-[16, 79, 52, 81, 56, 55, 40],
-[2, 83, 60, 19, 96, 27, 100]
+  "comparaEscuelas",
+  [
+    "Citaciones por Facultad",
+    "Reputación de Empleador",
+    "Reputación Académica",
+    "Empleabilidad",
+    "Sustentabilidad",
+    "Red de Investigación Internacional",
+    "Proporción de Profesorado Internacional",
+  ],
+  [16, 79, 52, 81, 56, 55, 40],
+  [2, 83, 60, 19, 96, 27, 100]
 );
 
 
