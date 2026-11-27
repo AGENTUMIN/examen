@@ -65,16 +65,12 @@ radar(
 radar(
   "comparaEscuelas",
   [
-    "Citaciones por Facultad",
-    "Reputación de Empleador",
-    "Reputación Académica",
     "Empleabilidad",
-    "Sustentabilidad",
-    "Red de Investigación Internacional",
-    "Proporción de Profesorado Internacional",
+    "Reputación Académica",
+    "Becas",
   ],
-  [16, 79, 52, 81, 56, 55, 40],
-  [2, 83, 60, 19, 96, 27, 100]
+  [16, 79, 52,],
+  [2, 83, 60,]
 );
 
 
